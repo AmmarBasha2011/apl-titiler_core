@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة titiler_core لـ APL.
 
-مكتبة titiler للغة APL.
+مكتبة titiler_core — مكتبة titiler للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية titiler، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -40,9 +40,16 @@ TITILER_CORE_FUNCS = {
     "تيتيلير_كور_ديبيندينسيس_إحصاءات_بارامس": "titiler.core.dependencies.StatisticsParams",
     "تيتيلير_كور_ديبيندينسيس_إنشاء_كولورماب_ديبيندينسي": "titiler.core.dependencies.create_colormap_dependency",
     "تيتيلير_كور_ديبيندينسيس_اسيتس_بارامس": "titiler.core.dependencies.AssetsParams",
-    "تيتيلير_كور_ديبيندينسيس_اسيتس_يكسبر_بارامس": "titiler.core.dependencies.AssetsExprParams",
+    "تيتيلير_كور_ديبيندينسيس_اسيتس_بيدكس_بارامس": "titiler.core.dependencies.AssetsBidxParams",
+    "تيتيلير_كور_ديبيندينسيس_اسيتس_بيدكس_يكسبر_بارامس": "titiler.core.dependencies.AssetsBidxExprParams",
+    "تيتيلير_كور_ديبيندينسيس_اسيتس_بيدكس_يكسبر_بارامس_وبتيونال": "titiler.core.dependencies.AssetsBidxExprParamsOptional",
     "تيتيلير_كور_ديبيندينسيس_افتراضي_ديبيندينسي": "titiler.core.dependencies.DefaultDependency",
     "تيتيلير_كور_ديبيندينسيس_افتراضي_ديبيندينسي_اس_قاموس": "titiler.core.dependencies.DefaultDependency.as_dict",
+    "تيتيلير_كور_ديبيندينسيس_بارس_اسيت_يكسبريسيون": "titiler.core.dependencies.parse_asset_expression",
+    "تيتيلير_كور_ديبيندينسيس_بارس_اسيت_ينديكسيس": "titiler.core.dependencies.parse_asset_indexes",
+    "تيتيلير_كور_ديبيندينسيس_باندس_بارامس": "titiler.core.dependencies.BandsParams",
+    "تيتيلير_كور_ديبيندينسيس_باندس_يكسبر_بارامس": "titiler.core.dependencies.BandsExprParams",
+    "تيتيلير_كور_ديبيندينسيس_باندس_يكسبر_بارامس_وبتيونال": "titiler.core.dependencies.BandsExprParamsOptional",
     "تيتيلير_كور_ديبيندينسيس_بريفيو_بارامس": "titiler.core.dependencies.PreviewParams",
     "تيتيلير_كور_ديبيندينسيس_بوفير_بارامس": "titiler.core.dependencies.BufferParams",
     "تيتيلير_كور_ديبيندينسيس_بيدكس_بارامس": "titiler.core.dependencies.BidxParams",
@@ -53,13 +60,12 @@ TITILER_CORE_FUNCS = {
     "تيتيلير_كور_ديبيندينسيس_داتاسيت_مسار_بارامس": "titiler.core.dependencies.DatasetPathParams",
     "تيتيلير_كور_ديبيندينسيس_دست_CRS_بارامس": "titiler.core.dependencies.DstCRSParams",
     "تيتيلير_كور_ديبيندينسيس_رينديرينج_بارامس": "titiler.core.dependencies.RenderingParams",
-    "تيتيلير_كور_ديبيندينسيس_زومس_بارامس": "titiler.core.dependencies.ZoomsParams",
     "تيتيلير_كور_ديبيندينسيس_كورد_CRS_بارامس": "titiler.core.dependencies.CoordCRSParams",
-    "تيتيلير_كور_ديبيندينسيس_كوفير_سكال_بارامس": "titiler.core.dependencies.CoverScaleParams",
     "تيتيلير_كور_ديبيندينسيس_هيستوجرام_بارامس": "titiler.core.dependencies.HistogramParams",
     "تيتيلير_كور_ديبيندينسيس_يكسبريسيون_بارامس": "titiler.core.dependencies.ExpressionParams",
     "تيتيلير_كور_ديبيندينسيس_يماج_رينديرينج_بارامس": "titiler.core.dependencies.ImageRenderingParams",
     "تيتيلير_كور_راوتينج_أضف_راوت_ديبيندينسيس": "titiler.core.routing.add_route_dependencies",
+    "تيتيلير_كور_راوتينج_ابيراوت_فاكتوري": "titiler.core.routing.apiroute_factory",
     "تيتيلير_كور_راوتينج_يندبوينت_سكوب": "titiler.core.routing.EndpointScope",
     "تيتيلير_كور_ريساورسيس_ريسبونسيس_JSON_ريسبونس": "titiler.core.resources.responses.JSONResponse",
     "تيتيلير_كور_ريساورسيس_ريسبونسيس_JSON_ريسبونس_ريندير": "titiler.core.resources.responses.JSONResponse.render",
@@ -82,6 +88,7 @@ TITILER_CORE_FUNCS = {
     "تيتيلير_كور_فاكتوري_الجوريثم_فاكتوري_ريجيستير_راوتيس": "titiler.core.factory.AlgorithmFactory.register_routes",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري": "titiler.core.factory.TilerFactory",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_إحصاءات": "titiler.core.factory.TilerFactory.statistics",
+    "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_باوندس": "titiler.core.factory.TilerFactory.bounds",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_بريفيو": "titiler.core.factory.TilerFactory.preview",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_بوينت": "titiler.core.factory.TilerFactory.point",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_تيل": "titiler.core.factory.TilerFactory.tile",
@@ -92,6 +99,7 @@ TITILER_CORE_FUNCS = {
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_طبّق_فيوير": "titiler.core.factory.TilerFactory.map_viewer",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_معلومات": "titiler.core.factory.TilerFactory.info",
     "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_وجك_مابس": "titiler.core.factory.TilerFactory.ogc_maps",
+    "تيتيلير_كور_فاكتوري_تيلير_فاكتوري_ومتس": "titiler.core.factory.TilerFactory.wmts",
     "تيتيلير_كور_فاكتوري_فاكتوري_يكستينسيون": "titiler.core.factory.FactoryExtension",
     "تيتيلير_كور_فاكتوري_فاكتوري_يكستينسيون_ريجيستير": "titiler.core.factory.FactoryExtension.register",
     "تيتيلير_كور_فاكتوري_كولور_طبّق_فاكتوري": "titiler.core.factory.ColorMapFactory",
@@ -99,13 +107,9 @@ TITILER_CORE_FUNCS = {
     "تيتيلير_كور_فاكتوري_مولتي_أساس_تيلير_فاكتوري": "titiler.core.factory.MultiBaseTilerFactory",
     "تيتيلير_كور_فاكتوري_مولتي_أساس_تيلير_فاكتوري_إحصاءات": "titiler.core.factory.MultiBaseTilerFactory.statistics",
     "تيتيلير_كور_فاكتوري_مولتي_أساس_تيلير_فاكتوري_معلومات": "titiler.core.factory.MultiBaseTilerFactory.info",
-    "تيتيلير_كور_فاليداتيون_ريكوير_جيوجسون_جيوميتريس": "titiler.core.validation.require_geojson_geometries",
-    "تيتيلير_كور_فاليداتيون_سيباراتيد_بارسيبل_فلوتس_ريجيكس": "titiler.core.validation.separated_parseable_floats_regex",
-    "تيتيلير_كور_فاليداتيون_فاليدات_بوكس": "titiler.core.validation.validate_bbox",
-    "تيتيلير_كور_فاليداتيون_فاليدات_جسون": "titiler.core.validation.validate_json",
-    "تيتيلير_كور_فاليداتيون_فاليدات_ريسكال": "titiler.core.validation.validate_rescale",
-    "تيتيلير_كور_فاليداتيون_فاليدات_كرس": "titiler.core.validation.validate_crs",
-    "تيتيلير_كور_فاليداتيون_فاليدات_كولور_فورمولا": "titiler.core.validation.validate_color_formula",
+    "تيتيلير_كور_فاكتوري_مولتي_باند_تيلير_فاكتوري": "titiler.core.factory.MultiBandTilerFactory",
+    "تيتيلير_كور_فاكتوري_مولتي_باند_تيلير_فاكتوري_إحصاءات": "titiler.core.factory.MultiBandTilerFactory.statistics",
+    "تيتيلير_كور_فاكتوري_مولتي_باند_تيلير_فاكتوري_معلومات": "titiler.core.factory.MultiBandTilerFactory.info",
     "تيتيلير_كور_موديلس_OGC_باوندينج_بوكس": "titiler.core.models.OGC.BoundingBox",
     "تيتيلير_كور_موديلس_OGC_بروبيرتيس": "titiler.core.models.OGC.Properties",
     "تيتيلير_كور_موديلس_OGC_بروبيرتيس_ستشيما": "titiler.core.models.OGC.PropertiesSchema",
@@ -122,39 +126,25 @@ TITILER_CORE_FUNCS = {
     "تيتيلير_كور_موديلس_OGC_وقت_ستامب": "titiler.core.models.OGC.TimeStamp",
     "تيتيلير_كور_موديلس_ريسبونسيس_إحصاءات_ين_جيو_JSON": "titiler.core.models.responses.StatisticsInGeoJSON",
     "تيتيلير_كور_موديلس_ريسبونسيس_بوينت": "titiler.core.models.responses.Point",
-    "تيتيلير_كور_موديلس_ريسبونسيس_فيتور_اتحاد_بوليجون_مولتي_بوليجون_قاموس_نص_معلومات": "titiler.core.models.responses.Feature[Union[Polygon, MultiPolygon], dict[str, Info]]",
-    "تيتيلير_كور_موديلس_ريسبونسيس_فيتور_اتحاد_بوليجون_مولتي_بوليجون_معلومات": "titiler.core.models.responses.Feature[Union[Polygon, MultiPolygon], Info]",
-    "تيتيلير_كور_موديلس_ريسبونسيس_فيتور_انوتاتيد_اتحاد_بوينت_مولتي_بوينت_سطر_نص_مولتي_سطر_نص_بوليجون_مولتي_بوليجون_جيوميتري_كوليكتيون_فيلد_معلومات_انوتاتيون_لاشيء_نوع_ريكويريد_صحيح_ديسكريميناتور_نوع_إحصاءات_ين_جيو_JSON": "titiler.core.models.responses.Feature[Annotated[Union[Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon, GeometryCollection], FieldInfo(annotation=NoneType, required=True, discriminator='type')], StatisticsInGeoJSON]",
-    "تيتيلير_كور_موديلس_ريسبونسيس_فيتور_كوليكتيون_فيتور_انوتاتيد_اتحاد_بوينت_مولتي_بوينت_سطر_نص_مولتي_سطر_نص_بوليجون_مولتي_بوليجون_جيوميتري_كوليكتيون_فيلد_معلومات_انوتاتيون_لاشيء_نوع_ريكويريد_صحيح_ديسكريميناتور_نوع_إحصاءات_ين_جيو_JSON": "titiler.core.models.responses.FeatureCollection[Feature[Annotated[Union[Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon, GeometryCollection], FieldInfo(annotation=NoneType, required=True, discriminator='type')], StatisticsInGeoJSON]]",
     "تيتيلير_كور_موديلس_ريسبونسيس_كولور_طبّق_ريف": "titiler.core.models.responses.ColorMapRef",
     "تيتيلير_كور_موديلس_ريسبونسيس_كولور_طبّق_قائمة": "titiler.core.models.responses.ColorMapList",
     "تيتيلير_كور_موديلس_كومون_لينك": "titiler.core.models.common.Link",
-    "تيتيلير_كور_موديلس_مابوكس_تي_تيلير_JSON": "titiler.core.models.mapbox.TiTilerJSON",
     "تيتيلير_كور_موديلس_مابوكس_تيل_JSON": "titiler.core.models.mapbox.TileJSON",
     "تيتيلير_كور_موديلس_مابوكس_تيل_JSON_كومبوت_سينتير": "titiler.core.models.mapbox.TileJSON.compute_center",
     "تيتيلير_كور_موديلس_مابوكس_لير_JSON": "titiler.core.models.mapbox.LayerJSON",
-    "تيتيلير_كور_ميدليوار_JSON_فورماتير": "titiler.core.middleware.JSONFormatter",
-    "تيتيلير_كور_ميدليوار_JSON_فورماتير_فورمات": "titiler.core.middleware.JSONFormatter.format",
-    "تيتيلير_كور_ميدليوار_JSON_فورماتير_كونفيرتير": "titiler.core.middleware.JSONFormatter.converter",
     "تيتيلير_كور_ميدليوار_إجمالي_وقت_ميدليوار": "titiler.core.middleware.TotalTimeMiddleware",
     "تيتيلير_كور_ميدليوار_ذاكرة_مؤقتة_كونترول_ميدليوار": "titiler.core.middleware.CacheControlMiddleware",
     "تيتيلير_كور_ميدليوار_لوجير_ميدليوار": "titiler.core.middleware.LoggerMiddleware",
     "تيتيلير_كور_ميدليوار_لوير_كاس_كويري_نص_ميدليوار": "titiler.core.middleware.LowerCaseQueryStringMiddleware",
-    "تيتيلير_كور_وتيلس_TMS_ليميتس": "titiler.core.utils.TMSLimits",
     "تيتيلير_كور_وتيلس_إنشاء_هتمل_ريسبونس": "titiler.core.utils.create_html_response",
     "تيتيلير_كور_وتيلس_اكسيبت_ميديا_نوع": "titiler.core.utils.accept_media_type",
     "تيتيلير_كور_وتيلس_باوندس_إلى_جيوميتري": "titiler.core.utils.bounds_to_geometry",
     "تيتيلير_كور_وتيلس_تشيك_كويري_بارامس": "titiler.core.utils.check_query_params",
-    "تيتيلير_كور_وتيلس_تمس_إلى_كسمل": "titiler.core.utils.tms_to_xml",
-    "تيتيلير_كور_وتيلس_تمس_ليميتس": "titiler.core.utils.tms_limits",
-    "تيتيلير_كور_وتيلس_تمس_ليميتس_إلى_كسمل": "titiler.core.utils.tms_limits_to_xml",
     "تيتيلير_كور_وتيلس_جلب_ديبيندينسي_كويري_بارامس": "titiler.core.utils.get_dependency_query_params",
     "تيتيلير_كور_وتيلس_حدّث_وبينابي": "titiler.core.utils.update_openapi",
-    "تيتيلير_كور_وتيلس_ديبيندينسيس_إلى_وبينابي_بارامس": "titiler.core.utils.dependencies_to_openapi_params",
     "تيتيلير_كور_وتيلس_ديسيرياليز_كويري_بارامس": "titiler.core.utils.deserialize_query_params",
     "تيتيلير_كور_وتيلس_ريسكال_اري": "titiler.core.utils.rescale_array",
     "تيتيلير_كور_وتيلس_ريندير_يماج": "titiler.core.utils.render_image",
-    "تيتيلير_كور_وتيلس_ريو_كرس_إلى_بيبروج": "titiler.core.utils.rio_crs_to_pyproj",
     "تيتيلير_كور_وتيلس_يكستراكت_كويري_بارامس": "titiler.core.utils.extract_query_params",
     "تيتيلير_كور_يرورس_أضف_استثناء_هاندليرس": "titiler.core.errors.add_exception_handlers",
     "تيتيلير_كور_يرورس_استثناء_هاندلير_فاكتوري": "titiler.core.errors.exception_handler_factory",
@@ -166,12 +156,12 @@ TITILER_CORE_FUNCS = {
 TITILER_CORE_CONSTS = {
 }
 
-IMPORT_MODULES = ['titiler', 'titiler.core.algorithm', 'titiler.core.algorithm.base', 'titiler.core.algorithm.dem', 'titiler.core.algorithm.image', 'titiler.core.algorithm.index', 'titiler.core.algorithm.ops', 'titiler.core.dependencies', 'titiler.core.errors', 'titiler.core.factory', 'titiler.core.middleware', 'titiler.core.models.OGC', 'titiler.core.models.common', 'titiler.core.models.mapbox', 'titiler.core.models.responses', 'titiler.core.resources.enums', 'titiler.core.resources.responses', 'titiler.core.routing', 'titiler.core.telemetry', 'titiler.core.utils', 'titiler.core.validation']
+IMPORT_MODULES = ['titiler', 'titiler.core.algorithm', 'titiler.core.algorithm.base', 'titiler.core.algorithm.dem', 'titiler.core.algorithm.image', 'titiler.core.algorithm.index', 'titiler.core.algorithm.ops', 'titiler.core.dependencies', 'titiler.core.errors', 'titiler.core.factory', 'titiler.core.middleware', 'titiler.core.models.OGC', 'titiler.core.models.common', 'titiler.core.models.mapbox', 'titiler.core.models.responses', 'titiler.core.resources.enums', 'titiler.core.resources.responses', 'titiler.core.routing', 'titiler.core.telemetry', 'titiler.core.utils']
 IMPORT_CHECK = r"(?<![\w.])(?:titiler)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 TITILER_CORE_HELP = [
-    "# titiler_core - مكتبة titiler للغة APL",
+    "# titiler_core - مكتبة titiler_core — مكتبة titiler للغة APL للغة APL",
 ]
 
 _TITILER_CORE_TOKEN = re.compile(
