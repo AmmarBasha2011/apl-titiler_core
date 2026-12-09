@@ -1,20 +1,20 @@
 {
-  "name": "titiler_core",
-  "package": "titiler-core",
-  "version": "1.0.0",
-  "title": "مكتبة titiler_core — مكتبة titiler للغة APL للغة APL",
-  "description": "مكتبة titiler للغة APL. كلمات عربية للغة APL تلف حزمة titiler.",
-  "entry": "titiler_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "titiler-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "titiler_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-titiler_core"
+ "name": "titiler_core",
+ "package": "titiler-core",
+ "version": "1.0.0",
+ "title": "مكتبة titiler_core للغة APL",
+ "description": "مكتبة titiler للغة APL. كلمات عربية للغة APL تلف حزمة titiler.",
+ "entry": "titiler_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "titiler-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "titiler_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-titiler_core"
 }
