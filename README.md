@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة titiler_core للغة APL
 
 مكتبة titiler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `titiler`.
